@@ -17,3 +17,13 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+/.vagrant
+
+Laravel
+
+bootstrap/compiled.php
+app/storage/
+public_html/storage
+public_html/hot
+/storage/pail
+.phpactor.json
